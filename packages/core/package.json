@@ -1,6 +1,6 @@
 {
   "name": "@gk-cli-dev/core",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "gk-cli-dev core",
   "keywords": [
     "cli"
@@ -18,5 +18,9 @@
   ],
   "scripts": {
     "test": "node ./__tests__/core.test.js"
+  },
+  "gitHead": "99e3f129ea3630f48fcc4eaa62487f2c394c1052",
+  "publishConfig": {
+    "access": "public"
   }
 }
